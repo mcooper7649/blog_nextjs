@@ -9,7 +9,7 @@ belt: white
 
 ## Flutter
 
-![Flutter-HomePage](Flutter-main.png)
+![Flutter-HomePage](Flutter-main.jpg)
 
 Flutter lets you design pixel-perfect mobile applications that are App Store and Google Play ready. Code once in Dart and ship to iOS, Android, web, and desktop — all from a single codebase. Unlike React Native, which leans on native platform components, Flutter renders its own widgets through its Impeller or Skia engine.
 
