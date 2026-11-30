@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Expo turns your React knowledge into real iOS and Android apps. Here is a practical intro — core components, StyleSheet, Expo Router navigation, and how to run on a real device in minutes.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A glowing smartphone floating above a wooden workbench, with small tool icons orbiting it and a vermilion wrench resting against the front face'
 ---
 
 If you know React, you already understand most of React Native. The same component model, the same hooks, the same props-and-state data flow. What changes are the building blocks: instead of `<div>` and `<p>` you use platform primitives, and instead of CSS classes you use a JavaScript object API called `StyleSheet`.
