@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: URL.canParse() returns true or false for a URL string — no more wrapping new URL() in a try/catch just to check if the input is valid.
 isFeatured: false
 belt: yellow
-coverPending: true
-coverPrompt: 'A large vermilion padlock sitting on top of a tangle of twisted copper pipes and valves, some pipes open and leaking, others sealed cleanly shut.'
 ---
 
 **TIL** about `URL.canParse()` — a static method that tells you whether a string is a valid URL without throwing an exception. It has been in every major runtime since mid-2023.
