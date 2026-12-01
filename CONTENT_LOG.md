@@ -83,3 +83,4 @@
 | 2026-11-28 | refactor(post) | Expand TanStack Query v5 post — fix first-person opening, add optimistic updates, dependent queries, useInfiniteQuery, and prefetching sections |
 | 2026-11-29 | chore(perf) | Convert flutter-intro inline image from PNG to JPEG (1200px wide, q82), saving ~580KB (692KB → 112KB) |
 | 2026-11-30 | post | New post "React Native with Expo: Build Mobile Apps With Your React Skills" — core components, StyleSheet, Expo Router navigation, platform code, and EAS Build workflow |
+| 2026-12-01 | post | New TIL post "URL.canParse() — Validate URLs Without try/catch" — static method returns true/false without throwing, with/without base URL, form validation and array-filter patterns, support table |
