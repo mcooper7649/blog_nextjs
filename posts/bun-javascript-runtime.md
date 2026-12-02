@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Bun is a fast all-in-one JavaScript toolkit — runtime, package manager, bundler, and test runner in a single binary.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A plump steamed bun resting on a wooden workshop bench beside a vermilion-handled wrench, with scattered gears and tiny tools surrounding it'
 ---
 
 Bun is a modern JavaScript runtime built from scratch with Zig and JavaScriptCore (the engine powering Safari). Its selling point: a single binary that replaces Node, npm, Webpack or esbuild, and Jest — all at once.
