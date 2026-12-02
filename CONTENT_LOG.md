@@ -84,3 +84,4 @@
 | 2026-11-29 | chore(perf) | Convert flutter-intro inline image from PNG to JPEG (1200px wide, q82), saving ~580KB (692KB → 112KB) |
 | 2026-11-30 | post | New post "React Native with Expo: Build Mobile Apps With Your React Skills" — core components, StyleSheet, Expo Router navigation, platform code, and EAS Build workflow |
 | 2026-12-01 | post | New TIL post "URL.canParse() — Validate URLs Without try/catch" — static method returns true/false without throwing, with/without base URL, form validation and array-filter patterns, support table |
+| 2026-12-02 | post | New post "Bun: One Tool for Running, Testing, and Bundling JavaScript" — runtime, package manager, test runner, Bun.serve() HTTP server, Bun.file() I/O, Node.js compatibility, and when to use Bun vs Node |
