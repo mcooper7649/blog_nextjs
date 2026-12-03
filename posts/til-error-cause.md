@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: ES2022 lets errors carry a cause so the original exception is never silently swallowed.
 isFeatured: false
 belt: yellow
-coverPending: true
-coverPrompt: 'A chain of iron links resting on a wooden workbench, one link painted vermilion, an open padlock lying beside it'
 ---
 
 ## The problem
