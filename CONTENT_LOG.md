@@ -86,3 +86,4 @@
 | 2026-12-01 | post | New TIL post "URL.canParse() — Validate URLs Without try/catch" — static method returns true/false without throwing, with/without base URL, form validation and array-filter patterns, support table |
 | 2026-12-02 | post | New post "Bun: One Tool for Running, Testing, and Bundling JavaScript" — runtime, package manager, test runner, Bun.serve() HTTP server, Bun.file() I/O, Node.js compatibility, and when to use Bun vs Node |
 | 2026-12-03 | post | New TIL post "Error.cause — Chain Errors Without Losing Context" — ES2022 cause option on Error constructor, Node.js output format, TypeScript type narrowing, recursive root-cause walker, support table |
+| 2026-12-04 | post | New post "WebSockets with Node.js and React: Real-Time Without Polling" — WebSocket protocol overview, Node.js ws server with broadcasting, React useWebSocket hook, Nginx proxy config, and when to use WebSockets vs SSE
