@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Build a WebSocket server with Node.js and the ws package, then consume it from React using a reusable custom hook — no polling, no long-polling, just a persistent bidirectional connection.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'Two vermilion tin cans connected by a taut string stretched tightly between them on a weathered wooden table, one can slightly tilted forward with sunlight casting a long shadow behind it'
 ---
 
 HTTP is a request-response protocol: the client asks, the server answers, the connection closes. That works fine for most web traffic, but as soon as you need the server to push data to the client — a live feed, a chat room, collaborative editing, real-time notifications — polling becomes an expensive workaround. WebSockets give you a persistent, bidirectional channel that stays open for the life of the connection.
