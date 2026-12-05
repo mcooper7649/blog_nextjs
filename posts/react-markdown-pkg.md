@@ -1,7 +1,7 @@
 ---
 title: 'Rendering Markdown in React with react-markdown'
 excerpt: 'react-markdown safely turns a markdown string into React elements — no dangerouslySetInnerHTML needed. This guide covers basic usage, GitHub Flavored Markdown, syntax highlighting, and custom components.'
-image: react-markdown.png
+image: react-markdown.jpg
 isFeatured: false
 date: '2020-04-24'
 belt: green

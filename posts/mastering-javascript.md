@@ -1,7 +1,7 @@
 ---
 title: 'Mastering Modern JavaScript: Patterns You Actually Use'
 date: '2026-06-07'
-image: mastering-js-thumb.png
+image: mastering-js-thumb.jpg
 excerpt: A practical tour of the modern JS features that come up every day — scoping, destructuring, array methods, async/await, and optional chaining.
 isFeatured: false
 belt: yellow
