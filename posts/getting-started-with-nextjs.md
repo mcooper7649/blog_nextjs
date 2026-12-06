@@ -1,7 +1,7 @@
 ---
 title: 'NextJS: Core Feature Overview'
 date: '2022-03-01'
-image: getting-started-nextjs.png
+image: getting-started-nextjs.jpg
 excerpt: NextJS is the React framework for production — it ships file-based routing, server-side rendering, static generation, and smart data fetching out of the box.
 isFeatured: false
 belt: yellow

@@ -88,3 +88,4 @@
 | 2026-12-03 | post | New TIL post "Error.cause — Chain Errors Without Losing Context" — ES2022 cause option on Error constructor, Node.js output format, TypeScript type narrowing, recursive root-cause walker, support table |
 | 2026-12-04 | post | New post "WebSockets with Node.js and React: Real-Time Without Polling" — WebSocket protocol overview, Node.js ws server with broadcasting, React useWebSocket hook, Nginx proxy config, and when to use WebSockets vs SSE
 | 2026-12-05 | chore(perf) | Convert 2 PNG covers to JPEG (mastering-js-thumb 195KB→28KB, react-markdown 123KB→88KB) and remove unused orphaned nextjs-app-router.png (136KB); total saving ~454KB
+| 2026-12-06 | chore(perf) | Remove 2 orphaned site images (max.png 2.7MB + myimage.png 117KB); convert getting-started-nextjs cover PNG→JPEG (133KB→36KB); total saving ~2.9MB |
