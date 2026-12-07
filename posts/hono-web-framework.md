@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Hono is a lightweight, TypeScript-first web framework built on the Fetch API — it runs on Node.js, Bun, Cloudflare Workers, and anywhere else that speaks web standards.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A glowing vermilion paper lantern hanging above a weathered wooden signpost with many directional arrows pointing different ways, at twilight on a misty mountain path'
 ---
 
 If you have written a backend in Express, you know the drill: add `@types/express`, configure body-parser, fight TypeScript for the tenth time over `req.body`, and discover that none of it runs on Cloudflare Workers or Bun's native HTTP server.
