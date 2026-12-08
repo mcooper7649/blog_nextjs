@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: ES2025 adds built-in map, filter, take, drop, flatMap, and more directly on iterators — no intermediate arrays needed.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A glass laboratory flask with glowing amber chain links falling through it, each link filtering tiny colored particles into a tidy pile below, the flask resting on a vermilion stone bench.'
 ---
 
 Iterators power `for...of` loops, `Array.from()`, and destructuring in JavaScript — but to transform one you had to convert it to an array first. ES2025 ships **iterator helpers**: a suite of lazy, chainable methods built directly into the iterator protocol.
