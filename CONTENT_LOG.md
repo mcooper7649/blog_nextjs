@@ -91,3 +91,4 @@
 | 2026-12-06 | chore(perf) | Remove 2 orphaned site images (max.png 2.7MB + myimage.png 117KB); convert getting-started-nextjs cover PNG→JPEG (133KB→36KB); total saving ~2.9MB |
 | 2026-12-07 | post | New post "Hono: A Web Framework That Runs Anywhere You Deploy" — Fetch API-based routing, Node.js/Bun adapters, middleware, Zod validation, route grouping, and comparison with Express |
 | 2026-12-08 | post | New TIL post "Iterator Helpers — Lazy map, filter, and take on Any Iterator" — ES2025 Iterator.prototype methods (map, filter, take, drop, flatMap, toArray, etc.), lazy chaining, generator use case, Iterator.from(), support table |
+| 2026-12-09 | post | New post "TypeScript Decorators: Annotate Classes and Methods Without Repeating Yourself" — standard TC39 decorators in TS 5.0+, method/class/accessor/field decorators, logging, registry, clamp, memoize, addInitializer patterns |
