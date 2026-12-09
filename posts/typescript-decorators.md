@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Standard TypeScript 5 decorators let you annotate classes, methods, and fields with reusable behaviour — logging, validation, and memoization without polluting your business logic.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A craftsman workbench scattered with ornate rubber stamps and inkpads, a brass hanko seal pressed into soft wax beside calligraphy paper, the central stamped impression painted vermilion'
 ---
 
 ## What decorators actually are
