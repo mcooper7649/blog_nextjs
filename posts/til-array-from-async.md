@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Array.fromAsync() is the async sibling of Array.from(). It accepts async iterables, await each value, and resolves to a plain array — no for-await loop required.
 isFeatured: false
 belt: yellow
-coverPending: true
-coverPrompt: 'A cascade of water droplets falling one by one into a vermilion ceramic bowl on a stone surface, each droplet arriving in sequence to form a small pool'
 ---
 
 ES2024 added a small but handy static method: `Array.fromAsync()`.
