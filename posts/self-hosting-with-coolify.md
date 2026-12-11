@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Run your own Heroku-style deployment platform on a cheap VPS — automatic SSL, GitHub webhooks, database management, and no per-seat pricing.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A heavy wooden control panel with glowing brass gauges and toggle switches mounted into a stone wall, a single vermilion power lever at its center.'
 ---
 
 Vercel and Netlify are genuinely good products. But at some point — when you need a persistent server, a database that is not managed-only, or a team plan that charges per seat — a self-hosted alternative starts looking attractive.
