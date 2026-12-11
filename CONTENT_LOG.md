@@ -93,3 +93,4 @@
 | 2026-12-08 | post | New TIL post "Iterator Helpers — Lazy map, filter, and take on Any Iterator" — ES2025 Iterator.prototype methods (map, filter, take, drop, flatMap, toArray, etc.), lazy chaining, generator use case, Iterator.from(), support table |
 | 2026-12-09 | post | New post "TypeScript Decorators: Annotate Classes and Methods Without Repeating Yourself" — standard TC39 decorators in TS 5.0+, method/class/accessor/field decorators, logging, registry, clamp, memoize, addInitializer patterns |
 | 2026-12-10 | post | New TIL post "Array.fromAsync() — Collect an Async Iterable Into an Array" — async sibling of Array.from(), async generator drain, async mapFn, sync iterable of promises, support table |
+| 2026-12-11 | post | New post "Coolify: Self-Host Your Deployments and Skip the Platform Tax" — install on a VPS, deploy a Next.js app with Nixpacks, Postgres database, persistent volumes, preview deployments, and one-click service templates |
