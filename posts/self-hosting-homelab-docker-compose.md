@@ -101,6 +101,116 @@ find /srv/backups -name 'app-*.sql.gz' -mtime +14 -delete
 
 Drop that in `/etc/cron.daily` (or a systemd timer) and you have point-in-time recovery you never have to remember to run. I test a restore every few months by piping a dump into a throwaway container — an untested backup isn't a backup.
 
+## Profiles: start only what you need
+
+As a homelab stack grows, some services aren't needed all the time — a metrics dashboard, a database admin UI, a debug proxy. Docker Compose **profiles** let you mark those services so they only start when explicitly requested.
+
+```yaml
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: app
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U app -d app']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  app:
+    image: myapp:latest
+    restart: unless-stopped
+    ports:
+      - '8080:8080'
+    depends_on:
+      db:
+        condition: service_healthy
+
+  grafana:
+    image: grafana/grafana:latest
+    restart: unless-stopped
+    profiles: [monitoring]
+    ports:
+      - '3001:3000'
+
+  prometheus:
+    image: prom/prometheus:latest
+    restart: unless-stopped
+    profiles: [monitoring]
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+
+volumes:
+  db_data:
+```
+
+Services without a `profiles:` key always start. Profiled services sit dormant until you explicitly request them:
+
+```bash
+# Start only db + app — monitoring stays down
+docker compose up -d
+
+# Bring up monitoring on top
+docker compose --profile monitoring up -d
+
+# Stop everything including profiled services
+docker compose --profile monitoring down
+```
+
+This is particularly useful for resource-hungry services — Grafana, Prometheus, Portainer — that you want available on demand without committing their RAM 24/7.
+
+## Splitting a large stack with `include:`
+
+A single `docker-compose.yml` becomes hard to navigate once you're running ten or more services. Compose v2.20+ supports `include:` to split across files while keeping a single entry point:
+
+```yaml
+# docker-compose.yml
+include:
+  - compose/database.yml
+  - compose/monitoring.yml
+
+services:
+  app:
+    image: myapp:latest
+    restart: unless-stopped
+    ports:
+      - '8080:8080'
+    depends_on:
+      db:
+        condition: service_healthy
+```
+
+```yaml
+# compose/database.yml
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: app
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U app -d app']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  db_data:
+```
+
+Included files each own their scope — volumes and networks defined in `compose/database.yml` are managed by that file. The root file can reference those services via `depends_on` because Compose merges everything into one flat namespace before resolving dependencies. All the usual `docker compose up/down/logs/ps` commands apply to the merged stack without any extra flags.
+
+For a homelab covering databases, media services, networking tools, and monitoring, keeping each concern in its own file makes the stack navigable and lets you version-control logical chunks independently.
+
 ## What this buys you
 
 The payoff is repeatability. My hosts are essentially cattle: a fresh Debian install, Docker, `git clone`, drop in the `.env`, and `docker compose up -d`. Everything that makes the machine *mine* is in those files. Adding a new service is a pull request to myself; removing one is deleting a block of YAML.
