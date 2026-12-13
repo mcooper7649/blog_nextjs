@@ -95,3 +95,4 @@
 | 2026-12-10 | post | New TIL post "Array.fromAsync() — Collect an Async Iterable Into an Array" — async sibling of Array.from(), async generator drain, async mapFn, sync iterable of promises, support table |
 | 2026-12-11 | post | New post "Coolify: Self-Host Your Deployments and Skip the Platform Tax" — install on a VPS, deploy a Next.js app with Nixpacks, Postgres database, persistent volumes, preview deployments, and one-click service templates |
 | 2026-12-12 | refactor(post) | Expand featured "Self-Hosting a Homelab with Docker Compose" post — add Compose profiles section (selective service starting with --profile) and include: section (splitting large stacks across multiple files, Compose v2.20+) |
+| 2026-12-13 | refactor(post) | Expand n8n post — add Schedule Trigger section with cron examples and $now Luxon usage, add Further Reading links to Compose/Nginx/Home Assistant posts |

@@ -82,6 +82,33 @@ The thing I didn't expect was how much the *visibility* would matter. Every exec
 
 It's also composable in a way scripts never were. The same `deploy-finished` webhook now branches: it notifies me *and* writes a row to Postgres for a little deploy-history dashboard. Adding that branch was dragging out one more node, not rewriting a script.
 
+## Using the Schedule node for time-based workflows
+
+The Webhook node reacts to incoming events. When you need something to happen at a fixed interval — a daily digest, a periodic health check, a weekly report — the **Schedule Trigger** node is the right choice instead.
+
+Add a Schedule Trigger and pick an interval. For a task that runs every morning at 7 AM, choose "Every Day" and set the time. For more precise control, switch to **Custom (Cron Expression)**: `0 7 * * *` runs at 07:00 UTC every day; `0 8 * * 1-5` runs at 08:00 on weekdays only. The node shows a plain-English preview so you can verify the expression without memorizing cron syntax.
+
+When the schedule fires, `$now` (a [Luxon](https://moment.github.io/luxon/) DateTime object, always available in Code nodes) gives you the execution timestamp. A minimal Code node for a timed workflow looks like this:
+
+```javascript
+// Code node — daily check message
+const date = $now.toFormat('yyyy-MM-dd');
+
+return [{
+  json: {
+    message: `Daily health check for ${date}`,
+  },
+}];
+```
+
+Wire Schedule Trigger → Code → HTTP Request and you have a cron-driven notification with a full execution log every time it runs — no crontab to edit, no script file to push, no silent failures.
+
 ## Where I'd start
 
 If you want to try this, host n8n with the Compose snippet above, then build the smallest workflow that removes a real annoyance — a webhook that pings you when a backup finishes, say. Get one end-to-end automation working and inspectable, and you'll start seeing candidates for it everywhere. My cron folder has been shrinking ever since.
+
+## Further Reading
+
+- [Self-Hosting a Homelab with Docker Compose](/posts/self-hosting-homelab-docker-compose) — the Compose foundation n8n slots right into
+- [Nginx as a Reverse Proxy with Docker](/posts/nginx-reverse-proxy-docker) — route n8n through Nginx with TLS instead of exposing port 5678 directly
+- [Running Home Assistant in Docker](/posts/home-assistant-on-docker) — another self-hosted automation layer that pairs well with n8n
