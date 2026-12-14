@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Use Redis to cache API responses, enforce rate limits, and fan out real-time messages — all without leaving your Node.js stack.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A glowing vermilion lightning bolt striking a stack of translucent blue memory chips arranged in a tower, surrounded by swirling data streams on a dark circuit-board surface'
 ---
 
 Every serious Node.js backend eventually hits the same wall: a slow third-party API call that fires on every request, a login endpoint that gets hammered during a sale, or a notification that needs to reach a hundred connected clients at once. Redis handles all three patterns cleanly, and it integrates with Node.js in a few lines.
