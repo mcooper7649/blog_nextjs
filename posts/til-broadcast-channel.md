@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: The native BroadcastChannel API lets tabs on the same origin talk to each other directly — no WebSocket, no polling, no localStorage hack.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A grid of identical glowing amber windows on a dark building, one window sends a bright beam of light to all the others, one beam painted vermilion.'
 ---
 
 You have almost certainly needed this: a user signs out in one tab, but every other open tab stays logged in until they reload. The usual fix is a `storage` event listener on `localStorage`, but that only fires in *other* tabs, not the current one, and it carries the event's key/value as a string you have to parse.
