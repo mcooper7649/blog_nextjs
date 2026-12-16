@@ -98,3 +98,4 @@
 | 2026-12-13 | refactor(post) | Expand n8n post — add Schedule Trigger section with cron examples and $now Luxon usage, add Further Reading links to Compose/Nginx/Home Assistant posts |
 | 2026-12-14 | post | New post "Redis with Node.js: Caching, Rate Limiting, and Pub/Sub" — Docker Redis setup, ioredis connection, cache get/set with TTL, cache invalidation, INCR-based rate limiting, and Pub/Sub with separate connections |
 | 2026-12-15 | post | New TIL post "BroadcastChannel — Sync State Across Browser Tabs Without a Server" — native cross-tab messaging API, sign-out-everywhere pattern, localStorage events comparison, support table, cleanup |
+| 2026-12-16 | post | New post "TypeScript Conditional Types: Write Types That Adapt to Their Input" — basic syntax, distributive behaviour, infer keyword, built-in utilities, union filtering with never, FunctionKeys pattern |
