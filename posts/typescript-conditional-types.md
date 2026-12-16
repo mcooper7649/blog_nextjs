@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Conditional types let TypeScript pick one type or another based on a condition — here is how they work and where they are genuinely useful.
 isFeatured: false
 belt: brown
-coverPending: true
-coverPrompt: 'A brass balance scale on a wooden bench, one pan holding a glowing blue crystal and the other holding a vermilion crystal, light casting sharp shadows across a stone surface.'
 ---
 
 Conditional types are one of the more powerful corners of TypeScript's type system. The basic form looks almost identical to a JavaScript ternary:
