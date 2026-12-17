@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: ES2022 Object.hasOwn() replaces the awkward Object.prototype.hasOwnProperty.call() pattern with a clean, unshadowable static method.
 isFeatured: false
 belt: white
-coverPending: true
-coverPrompt: 'A row of antique brass mail slots embedded in a stone wall, the leftmost slot painted vermilion and stamped with a keyhole symbol, dusty afternoon light streaming through a narrow window.'
 ---
 
 The classic way to safely check whether an object has an own property (not inherited from its prototype) looks like this:
