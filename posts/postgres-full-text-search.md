@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Use tsvector, tsquery, GIN indexes, and ranking to add fast, typo-tolerant-enough search to a Node.js app using only PostgreSQL.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A stone elephant holding a brass magnifying glass over a long wall of wooden filing drawers, with one drawer painted vermilion'
 ---
 
 Most apps that need "a search box" reach for `LIKE '%term%'` first. It works until the table grows: a leading wildcard cannot use a normal B-tree index, so every query scans every row, and it knows nothing about language. Searching for "running" will not find "run", and results come back in no particular order.
