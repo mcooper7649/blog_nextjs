@@ -101,3 +101,4 @@
 | 2026-12-16 | post | New post "TypeScript Conditional Types: Write Types That Adapt to Their Input" — basic syntax, distributive behaviour, infer keyword, built-in utilities, union filtering with never, FunctionKeys pattern |
 | 2026-12-17 | post | New TIL post "Object.hasOwn() — The Safe Way to Check Own Properties" — ES2022 static method replacing hasOwnProperty.call(), prototype-less objects edge case, shadowing edge case, TypeScript lib.es2022 usage |
 | 2026-12-18 | post | New post "PostgreSQL Full-Text Search: Build Real Search Without Elasticsearch" — tsvector/tsquery, websearch_to_tsquery, generated column + GIN index, ts_rank weights, ts_headline, Node.js pg search endpoint, prefix matching, and limits |
+| 2026-12-19 | docs | Refresh README project structure — add Spotlight/BeltChip/Footer components, lib/belts.js and site.js, feed.xml, latest-posts API, scripts/cover_job.py, images/site |

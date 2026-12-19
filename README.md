@@ -76,25 +76,32 @@ Only needed if you want the contact form to save messages. The rest of the site 
 ```
 blog_nextjs/
 ├── components/
-│   ├── home-page/      # Hero + FeaturedPosts
-│   ├── posts/          # PostsGrid, PostItem, PostDetail (renders markdown)
+│   ├── home-page/      # Hero, Spotlight (newest featured post), FeaturedPosts
+│   ├── posts/          # AllPosts, PostsGrid, PostItem, PostDetail (renders markdown)
 │   ├── contact/        # Contact form
-│   ├── layout/         # MainNavigation, Layout wrapper
-│   └── ui/             # Notification component
+│   ├── layout/         # MainNavigation, Footer, Logo, Layout wrapper
+│   └── ui/             # BeltChip, Notification
 ├── lib/
-│   └── posts-util.js   # getAllPosts, getFeaturedPosts, getPostData
+│   ├── posts-util.js   # getAllPosts, getFeaturedPosts, getPostData
+│   ├── belts.js        # Belt (difficulty) definitions
+│   └── site.js         # Site-wide constants (URL, name, defaults)
 ├── pages/
-│   ├── index.js        # Home — featured posts
+│   ├── index.js        # Home: spotlight + featured posts
 │   ├── posts/
 │   │   ├── index.js    # All posts
 │   │   └── [slug].js   # Individual post
 │   ├── contact.js
 │   ├── sitemap.xml.js  # Dynamic XML sitemap (SSR)
+│   ├── feed.xml.js     # RSS feed
 │   └── api/
-│       └── contact.js  # Contact form API route → MongoDB
+│       ├── contact.js        # Contact form API route -> MongoDB
+│       └── latest-posts.js   # Newest posts as JSON (used by the portfolio)
 ├── posts/              # Markdown blog posts (one file = one post)
+├── scripts/
+│   └── cover_job.py    # Generates post covers on a local GPU
 └── public/
     ├── images/posts/   # Post cover images, grouped by slug
+    ├── images/site/    # Cover placeholder, logo, default OpenGraph image
     └── robots.txt
 ```
 
