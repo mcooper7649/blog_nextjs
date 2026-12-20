@@ -173,3 +173,9 @@ Template literal types extend TypeScript's string handling into the type system.
 - Extract sub-strings with `infer` inside conditional types.
 
 Start small: replace one stringly-typed event name or CSS class string in your codebase with a template literal type, and the compiler starts doing work your tests used to do.
+
+
+## Further Reading
+
+- [TypeScript Conditional Types](/posts/typescript-conditional-types) — pair `infer` with template literals to parse string types
+- [TypeScript Generics](/posts/typescript-generics) — the generic constraints these types rely on

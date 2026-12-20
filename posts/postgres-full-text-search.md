@@ -178,3 +178,10 @@ Postgres full-text search is lexical, not semantic and not fuzzy. Keep these in 
 ## When to Use It
 
 If your data already lives in Postgres and you need keyword search over thousands to millions of rows, this approach is hard to beat on simplicity: no second datastore to sync, transactional consistency with your writes, and a handful of SQL features you already have. Start here, measure, and only add infrastructure when a real requirement outgrows it.
+
+
+## Further Reading
+
+- [PostgreSQL for Node.js Developers](/posts/postgres) — setup, queries, and connecting from Node
+- [Building a REST API with Node.js, Express, and PostgreSQL](/posts/rest-api-express-postgres) — wire a search query into an endpoint
+- [Drizzle ORM with TypeScript and Postgres](/posts/drizzle-orm-typescript-postgres) — typed queries, including raw SQL fragments

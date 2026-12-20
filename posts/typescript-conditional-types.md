@@ -171,3 +171,10 @@ Recursive conditional types like this work in TypeScript 4.1+ but can get slow a
 | `never` in the false branch | Filters a union by dropping unwanted members |
 
 The built-in utilities — `ReturnType`, `Parameters`, `Awaited`, `Extract`, `Exclude`, `NonNullable` — cover the common cases. Conditional types are most valuable when you need to go beyond those, building generic wrappers or type-level transformations that keep downstream code precise without manual annotation.
+
+
+## Further Reading
+
+- [TypeScript Utility Types](/posts/typescript-utility-types) — the built-in helpers, many of which are conditional types under the hood
+- [TypeScript Generics](/posts/typescript-generics) — the foundation conditional types build on
+- [Template Literal Types](/posts/typescript-template-literal-types) — combine with `infer` to parse string types
