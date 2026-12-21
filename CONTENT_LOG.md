@@ -103,3 +103,4 @@
 | 2026-12-18 | post | New post "PostgreSQL Full-Text Search: Build Real Search Without Elasticsearch" — tsvector/tsquery, websearch_to_tsquery, generated column + GIN index, ts_rank weights, ts_headline, Node.js pg search endpoint, prefix matching, and limits |
 | 2026-12-19 | docs | Refresh README project structure — add Spotlight/BeltChip/Footer components, lib/belts.js and site.js, feed.xml, latest-posts API, scripts/cover_job.py, images/site |
 | 2026-12-20 | refactor(post) | Add Further Reading cross-links to conditional-types, template-literal-types, and postgres-full-text-search posts (previously had no internal links); verified all existing internal /posts/ links resolve |
+| 2026-12-21 | post | New post "Room Database for Android: Local Persistence with Kotlin, Flow, and KSP" — entities, DAOs, Flow queries, ViewModel/Compose wiring, relations, migrations, type converters, and DAO tests |
