@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Store structured data on-device with Room. Entities, DAOs, Flow-based queries, migrations, and how to wire it into a ViewModel and Compose screen.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A wooden cabinet of small labelled drawers standing open on a workshop bench, one drawer glowing vermilion, with a brass key resting beside it'
 ---
 
 Almost every Android app eventually needs to keep data on the device: a to-do list, cached API responses, a draft the user has not submitted yet. Android ships with SQLite, but writing raw SQL strings and cursor-handling code by hand is verbose and easy to get wrong.
