@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Intl.RelativeTimeFormat turns numbers into localized phrases like "yesterday" or "in 2 hours". It is built into every modern browser and Node.js, so you can drop the date library.
 isFeatured: false
 belt: yellow
-coverPending: true
-coverPrompt: 'A weathered stone sundial beside a stack of small wooden hourglasses, with one hourglass sand painted vermilion'
 ---
 
 Showing "3 days ago" in a UI usually means pulling in a date library or hand-rolling a pile of `if` statements. The platform already has this: `Intl.RelativeTimeFormat`.
