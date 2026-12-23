@@ -105,3 +105,4 @@
 | 2026-12-20 | refactor(post) | Add Further Reading cross-links to conditional-types, template-literal-types, and postgres-full-text-search posts (previously had no internal links); verified all existing internal /posts/ links resolve |
 | 2026-12-21 | post | New post "Room Database for Android: Local Persistence with Kotlin, Flow, and KSP" — entities, DAOs, Flow queries, ViewModel/Compose wiring, relations, migrations, type converters, and DAO tests |
 | 2026-12-22 | post | New TIL post "Intl.RelativeTimeFormat — \"3 Days Ago\" Without moment.js" — relative time formatting, numeric auto, locales, style, unit-picker helper, React/hydration note |
+| 2026-12-23 | post | New post "Server-Sent Events: One-Way Real-Time Streaming Over Plain HTTP" — SSE wire format, dependency-free Node server, EventSource, React hook, Last-Event-ID replay, proxy/HTTP2/auth gotchas |
