@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Server-Sent Events push updates from server to browser over a normal HTTP response, with automatic reconnection built in. Build an SSE endpoint in Node.js and consume it from React.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A single stone water channel carrying a steady stream of glowing paper lanterns in one direction toward a small wooden pavilion, with one lantern painted vermilion'
 ---
 
 If your app only needs the server to push data to the browser — build progress, notifications, a live dashboard, streamed LLM output — a WebSocket is often more machinery than you need. **Server-Sent Events (SSE)** do one-way streaming over an ordinary HTTP response, and the browser handles reconnection for you.
