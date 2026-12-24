@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Intl.ListFormat joins an array into a natural, localized sentence fragment like "red, green, and blue". It is built into every modern browser and Node.js, so you can delete the join-and-replace helper.
 isFeatured: false
 belt: white
-coverPending: true
-coverPrompt: 'A row of wooden beads of different sizes threaded on one string, with the last bead painted vermilion, resting on a plain wooden table'
 ---
 
 Turning `['red', 'green', 'blue']` into "red, green, and blue" usually means a helper full of `slice`, `join`, and special cases for one or two items. The platform has this built in: `Intl.ListFormat`.
