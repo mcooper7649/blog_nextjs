@@ -107,3 +107,4 @@
 | 2026-12-22 | post | New TIL post "Intl.RelativeTimeFormat — \"3 Days Ago\" Without moment.js" — relative time formatting, numeric auto, locales, style, unit-picker helper, React/hydration note |
 | 2026-12-23 | post | New post "Server-Sent Events: One-Way Real-Time Streaming Over Plain HTTP" — SSE wire format, dependency-free Node server, EventSource, React hook, Last-Event-ID replay, proxy/HTTP2/auth gotchas |
 | 2026-12-24 | post | New TIL post "Intl.ListFormat — \"A, B, and C\" Without Hand-Rolled Joins" — conjunction/disjunction/unit types, style option, locale differences, formatToParts in React, support table |
+| 2026-12-25 | post | New post "Tailscale: Reach Your Homelab From Anywhere Without Opening Ports" — tailnet setup, MagicDNS, subnet routers, exit nodes, Docker sidecar, tailscale serve, ACL tags, gotchas |
