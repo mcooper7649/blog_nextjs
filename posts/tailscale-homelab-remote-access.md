@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Put your servers on a private WireGuard-based network with Tailscale. Install, MagicDNS, subnet routers, exit nodes, ACLs, and running it in Docker.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'a single heavy wooden gate in a stone wall with one glowing vermilion lantern hanging above it, a narrow private path leading through it into a quiet garden'
 ---
 
 The classic way to reach a homelab from outside is to forward a port on your router, point a dynamic DNS name at it, and hope the service behind it is patched. Every forwarded port is a public door that the whole internet can knock on.
