@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: Why Postgres runs out of connections, how to use pg.Pool correctly in Node.js, and when to put PgBouncer in front of the database. Includes a Docker Compose setup.
 isFeatured: false
 belt: brown
-coverPending: true
-coverPrompt: 'A stone elephant standing at a small wooden toll gate letting only a few travelers through at a time into a hall of filing drawers, with one vermilion lantern hanging over the gate'
 ---
 
 Every PostgreSQL connection is expensive. The server forks a dedicated backend process for each client connection, and each one holds memory and a slot in a fixed table. The limit is the `max_connections` setting, which defaults to 100. Hit it and new clients get this:
