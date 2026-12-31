@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: .at() accepts negative indexes, so arr.at(-1) returns the last element. It works on arrays, strings, and typed arrays, and it removes a whole class of length-minus-one bugs.
 isFeatured: false
 belt: white
-coverPending: true
-coverPrompt: 'A long row of wooden mailboxes on a post where the very last mailbox on the right has a bright vermilion flag raised'
 ---
 
 Grabbing the last item of an array in JavaScript has always meant repeating yourself:
