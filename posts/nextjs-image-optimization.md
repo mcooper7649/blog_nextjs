@@ -5,8 +5,6 @@ image: cover.jpg
 excerpt: How next/image actually works — on-demand resizing, the sizes prop, fill mode, remotePatterns, blur placeholders, and the config options that control the image cache.
 isFeatured: false
 belt: green
-coverPending: true
-coverPrompt: 'A wooden craftsman sizing a single large stone tablet into several smaller tablets on a workbench, with one vermilion tablet set apart at the front'
 ---
 
 Images are usually the heaviest thing on a page, and they are the most common cause of a slow Largest Contentful Paint and of layout shift. The `next/image` component tackles both, but only if you understand what it does for you and what it expects from you.
