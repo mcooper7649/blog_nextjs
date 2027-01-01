@@ -110,3 +110,4 @@
 | 2026-12-25 | post | New post "Tailscale: Reach Your Homelab From Anywhere Without Opening Ports" — tailnet setup, MagicDNS, subnet routers, exit nodes, Docker sidecar, tailscale serve, ACL tags, gotchas |
 | 2026-12-30 | post | New post "PostgreSQL Connection Pooling: node-postgres Pool and PgBouncer" — why connections run out, pg.Pool config, transactions with pool.connect, PgBouncer Compose setup, pool modes and prepared-statement caveats |
 | 2026-12-31 | post | New TIL post "Array.prototype.at() — Negative Indexes Without arr[arr.length - 1]" — negative indexing, strings/typed arrays, UTF-16 caveat, integer coercion, TypeScript undefined return |
+| 2027-01-01 | post | New post "next/image Deep Dive: Sizes, Remote Images, and Blur Placeholders" — on-demand optimizer, static imports, remotePatterns, sizes prop, fill, blur placeholders, priority, formats/cache config |
