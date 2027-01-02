@@ -216,3 +216,10 @@ For a homelab covering databases, media services, networking tools, and monitori
 The payoff is repeatability. My hosts are essentially cattle: a fresh Debian install, Docker, `git clone`, drop in the `.env`, and `docker compose up -d`. Everything that makes the machine *mine* is in those files. Adding a new service is a pull request to myself; removing one is deleting a block of YAML.
 
 If you're starting your own lab, resist the urge to install things directly on the host. Put it in Compose, commit it, give it a healthcheck and a named volume, and let your future self thank you the next time hardware fails.
+
+
+## Further Reading
+
+- [Self-Hosting RustDesk: A Private Remote Desktop Server in Under 10 Minutes](/posts/self-hosting-rustdesk)
+- [Nginx as a Reverse Proxy with Docker: Route All Your Services Through One Port](/posts/nginx-reverse-proxy-docker)
+- [Docker Multi-Stage Builds: Smaller Images, Faster Deploys](/posts/docker-multi-stage-builds)

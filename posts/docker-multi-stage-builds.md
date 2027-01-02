@@ -153,3 +153,9 @@ For a detailed breakdown, `docker scout cves myapp:latest` (or `dive myapp:lates
 Multi-stage builds are one of those Docker features where once you start using them, you can't imagine going back. Smaller images mean faster pushes, faster pulls, a smaller attack surface, and lower storage costs on your registry. The Dockerfile gets a bit longer, but the extra `FROM` line costs nothing at runtime — only the final stage ships.
 
 If you're running containers in your homelab, on Fly.io, or anywhere that bills by storage or transfer, this is the first optimization worth making.
+
+
+## Further Reading
+
+- [Self-Hosting a Homelab with Docker Compose](/posts/self-hosting-homelab-docker-compose)
+- [Nginx as a Reverse Proxy with Docker: Route All Your Services Through One Port](/posts/nginx-reverse-proxy-docker)

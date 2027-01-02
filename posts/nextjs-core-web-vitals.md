@@ -161,3 +161,8 @@ Before shipping a Next.js page, run through this list:
 Lighthouse in Chrome DevTools gives you quick lab results without deploying. Test a production build (`next build && next start`), since dev mode is much slower. Lab tools can't measure INP directly because no real user is interacting, so use the data from `useReportWebVitals` or Chrome's field data to confirm the result.
 
 Core Web Vitals optimization isn't magic. A lot of the gains come from a handful of repeatable fixes applied consistently.
+
+
+## Further Reading
+
+- [next/image Deep Dive: Sizes, Remote Images, and Blur Placeholders](/posts/nextjs-image-optimization)

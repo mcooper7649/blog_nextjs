@@ -252,3 +252,10 @@ With nginx as the single entry point to your homelab, you get:
 - **Easy onboarding** for new services: add a `conf.d/newservice.conf`, reload, done.
 
 The pattern scales to as many services as you want to run on a single VPS or home server.
+
+
+## Further Reading
+
+- [Self-Hosting a Homelab with Docker Compose](/posts/self-hosting-homelab-docker-compose)
+- [Tailscale: Reach Your Homelab From Anywhere Without Opening Ports](/posts/tailscale-homelab-remote-access)
+- [Running Home Assistant in Docker: From Zero to Your First Automation](/posts/home-assistant-on-docker)

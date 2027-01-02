@@ -223,3 +223,9 @@ const result = await db.execute(
 Pick Drizzle when you want queries that map closely to SQL, need a small bundle for edge deployments, or dislike the code-generation step. Pick Prisma when you prefer its polished GUI (Prisma Studio), richer documentation, or the schema DSL feels more natural to your team.
 
 Both are production-ready — the right choice is whichever mental model fits how you think about your data.
+
+
+## Further Reading
+
+- [Prisma ORM: Type-Safe Database Queries for Node.js](/posts/prisma-orm-node-postgres)
+- [PostgreSQL Connection Pooling: node-postgres Pool and PgBouncer](/posts/postgres-connection-pooling-pgbouncer)

@@ -143,3 +143,10 @@ Now I can diff every automation change, roll back a bad edit, and see exactly wh
 I've been slowly wiring in more sensors: a Zigbee motion sensor in the garage (via a Sonoff Zigbee 3.0 USB dongle passed through with `devices:`), a template sensor that derives "is anyone watching TV" from the TV's power draw, and a few REST sensors polling my NAS API. Each one follows the same pattern — add the integration, watch the entity appear in the UI, write a simple automation against it.
 
 That's the thing about Home Assistant. The initial setup takes an afternoon. Then you keep finding one more thing to automate.
+
+
+## Further Reading
+
+- [Self-Hosting a Homelab with Docker Compose](/posts/self-hosting-homelab-docker-compose)
+- [Tailscale: Reach Your Homelab From Anywhere Without Opening Ports](/posts/tailscale-homelab-remote-access)
+- [Nginx as a Reverse Proxy with Docker: Route All Your Services Through One Port](/posts/nginx-reverse-proxy-docker)
